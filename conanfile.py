@@ -14,7 +14,6 @@ class QtIFConan(ConanFile):
     jsonInfo = json.load(open("info.json", 'r'))
     # ---Package reference---
     name = jsonInfo["projectName"]
-    version = jsonInfo["version"]
     user = jsonInfo["domain"]
     channel = "stable"
     # ---Metadata---
